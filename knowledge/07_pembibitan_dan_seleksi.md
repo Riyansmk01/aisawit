@@ -1,0 +1,9 @@
+# Pembibitan dan Seleksi Bibit Kelapa Sawit
+
+Pemilihan bahan tanam unggul merupakan fondasi produktivitas kebun kelapa sawit selama satu siklus tanam sekitar 25 tahun. Sebagian besar perkebunan komersial menanam varietas hibrida Tenera hasil persilangan antara induk Dura (cangkang tebal, daging buah tipis) dan tetua jantan Pisifera (tanpa cangkang, steril betina). Varietas Tenera memiliki cangkang tipis, cincin serabut di sekeliling cangkang, dan daging buah (mesokarp) yang tebal sehingga menghasilkan rendemen minyak tinggi.
+
+Pembibitan kelapa sawit umumnya dilakukan dengan sistem dua tahap (double stage nursery), yaitu pembibitan awal (pre-nursery) dan pembibitan utama (main nursery). Tahap pre-nursery berlangsung sejak kecambah ditanam di polibag kecil selama sekitar 3 bulan dengan naungan terkontrol untuk melindungi bibit dari sinar matahari langsung dan hujan deras. Setelah berumur 3 bulan dan berdaun 3 sampai 4 helai, bibit dipindahkan (transplanting) ke polibag besar di main nursery hingga siap tanam di lapangan pada umur 10 sampai 12 bulan.
+
+Media tanam pembibitan sebaiknya menggunakan tanah lapisan atas (topsoil) yang gembur, bebas sisa akar atau batu, dan memiliki drainase baik agar akar berkembang optimal. Penyiraman dilakukan teratur dua kali sehari pada pagi dan sore hari apabila tidak turun hujan, karena bibit sangat peka terhadap kekeringan maupun genangan air yang dapat memicu penyakit akar dan daun.
+
+Seleksi bibit abnormal (culling) wajib dilaksanakan secara ketat pada fase pre-nursery, saat pemindahan ke main nursery, dan sebelum bibit dikirim ke lapangan. Bibit abnormal seperti daun berputar (twisted shoot), daun sempit seperti rumput (narrow grass leaf), tumbuh kerdil, daun berkerut (crinkled leaf), atau bibit kembar yang tidak layak harus dimusnahkan agar tidak menurunkan potensi produksi blok selama puluhan tahun.

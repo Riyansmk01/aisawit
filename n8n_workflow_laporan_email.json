@@ -1,0 +1,73 @@
+{
+  "name": "Laporan Mingguan Sawit ke Email",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [1],
+              "triggerAtHour": 7,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "schedule-senin",
+      "name": "Schedule Trigger (Senin 07:00)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/report"
+      },
+      "id": "http-report",
+      "name": "Generate Laporan DOCX",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "fileSelector": "={{ $json.file }}"
+      },
+      "id": "read-docx",
+      "name": "Baca Berkas Laporan",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [720, 300]
+    },
+    {
+      "parameters": {
+        "fromEmail": "kebun@contoh-perusahaan.local",
+        "toEmail": "manajer@contoh-perusahaan.local",
+        "subject": "Laporan Produksi Kebun Sawit Mingguan",
+        "text": "Terlampir laporan produksi kebun sawit otomatis beserta ringkasan AI.",
+        "options": {
+          "attachments": "data"
+        }
+      },
+      "id": "send-email",
+      "name": "Kirim Email Laporan",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [960, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger (Senin 07:00)": {
+      "main": [[{"node": "Generate Laporan DOCX", "type": "main", "index": 0}]]
+    },
+    "Generate Laporan DOCX": {
+      "main": [[{"node": "Baca Berkas Laporan", "type": "main", "index": 0}]]
+    },
+    "Baca Berkas Laporan": {
+      "main": [[{"node": "Kirim Email Laporan", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false
+}

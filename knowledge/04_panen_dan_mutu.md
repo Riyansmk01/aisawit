@@ -1,0 +1,9 @@
+# Panen dan Mutu Tandan Buah Segar
+
+Fraksi kematangan buah kelapa sawit dikelompokkan dari fraksi 0 sampai fraksi 5 berdasarkan jumlah brondolan yang lepas dari tandan di pohon maupun di piringan sebelum dipanen. Fraksi 00 dan fraksi 0 adalah buah sangat mentah dengan tidak ada brondolan lepas atau hampir seluruh buah masih berwarna hitam keunguan. Fraksi 1 merupakan buah mengkal yang baru memiliki sedikit brondolan lepas, sedangkan fraksi 2 adalah buah kurang matang dengan jumlah brondolan lepas masih di bawah standar matang panen.
+
+Fraksi 3 merupakan kategori buah matang optimal untuk dipanen, yaitu ketika sekitar 25 hingga 50 persen bagian luar tandan telah membrondol atau minimal terdapat sekitar 10 brondolan segar yang jatuh alami di piringan (atau mengikuti standar jumlah brondolan per kilogram tandan di kebun). Fraksi 4 adalah buah lewat matang dengan sebagian besar buah luar telah membrondol dan berisiko memiliki kadar asam lemak bebas (ALB / FFA) yang meningkat. Fraksi 5 adalah buah terlalu matang atau busuk karena sebagian besar buah sudah lepas dari tandan dan kualitas minyaknya menurun.
+
+Rotasi panen atau pusingan panen yang baik umumnya berkisar antara 7 hingga 10 hari sekali di setiap blok kebun. Rotasi panen yang terjaga mencegah penumpukan buah lewat matang (fraksi 4 dan 5), menekan kenaikan asam lemak bebas, serta memastikan semua brondolan dikutip bersih dari piringan untuk diangkut ke pabrik kelapa sawit (PKS) dalam waktu maksimal 24 jam setelah dipanen.
+
+Rendemen CPO (Crude Palm Oil Extraction Rate / OER) adalah persentase minyak sawit mentah yang berhasil diekstraksi terhadap total berat Tandan Buah Segar (TBS) yang diolah di pabrik. Rendemen CPO sangat dipengaruhi oleh kematangan buah saat panen (proporsi fraksi matang), kebersihan pengutipan brondolan, kecepatan pengangkutan ke pabrik, serta jenis bahan tanam.
